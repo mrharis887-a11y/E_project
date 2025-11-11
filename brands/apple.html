@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <meta name="Description" content="Enter your description here"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <title>Smartphones - Liberty Electronics</title>
+  <style>
+    .smartphone-hero {
+      background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                  url('https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1200&q=80');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      padding: 80px 0;
+      text-align: center;
+    }
+    
+    .breadcrumb {
+      background-color: transparent;
+      padding: 15px 0;
+    }
+    
+    .breadcrumb-item a {
+      color: #ff6600;
+      text-decoration: none;
+    }
+    
+    .breadcrumb-item.active {
+      color: #6c757d;
+    }
+    
+    .product-card {
+      border: 1px solid #e9ecef;
+      border-radius: 10px;
+      transition: all 0.3s ease;
+      margin-bottom: 25px;
+      height: 100%;
+    }
+    
+    .product-card:hover {
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+      transform: translateY(-5px);
+    }
+    
+    .product-image {
+      height: 200px;
+      object-fit: contain;
+      padding: 20px;
+    }
+    
+    .product-badge {
+      position: absolute;
+      top: 15px;
+      left: 15px;
+      background-color: #ff6600;
+      color: white;
+      padding: 5px 10px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    
+    .brand-logo {
+      height: 25px;
+      object-fit: contain;
+      margin-bottom: 10px;
+    }
+    
+    .price-section {
+      margin: 15px 0;
+    }
+    
+    .current-price {
+      font-size: 20px;
+      font-weight: 700;
+      color: #ff6600;
+    }
+    
+    .original-price {
+      text-decoration: line-through;
+      color: #6c757d;
+      font-size: 16px;
+      margin-left: 8px;
+    }
+    
+    .discount-badge {
+      background-color: #28a745;
+      color: white;
+      padding: 2px 8px;
+      border-radius: 12px;
+      font-size: 12px;
+      margin-left: 8px;
+    }
+    
+    .btn-buy {
+      background-color: #ff6600;
+      color: white;
+      border: none;
+      border-radius: 20px;
+      padding: 8px 20px;
+      font-weight: 600;
+      transition: all 0.3s;
+    }
+    
+    .btn-buy:hover {
+      background-color: #e55a00;
+      color: white;
+    }
+    
+    .btn-cart {
+      background-color: #6c757d;
+      color: white;
+      border: none;
+      border-radius: 20px;
+      padding: 8px 20px;
+      font-weight: 600;
+      transition: all 0.3s;
+    }
+    
+    .btn-cart:hover {
+      background-color: #5a6268;
+      color: white;
+    }
+    
+    .features-section {
+      background-color: #f8f9fa;
+      padding: 60px 0;
+      margin-top: 40px;
+    }
+    
+    .feature-box {
+      background: white;
+      border-radius: 10px;
+      padding: 30px;
+      text-align: center;
+      height: 100%;
+      transition: all 0.3s;
+      border: 1px solid #e9ecef;
+    }
+    
+    .feature-box:hover {
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+    
+    .feature-icon {
+      font-size: 40px;
+      color: #ff6600;
+      margin-bottom: 20px;
+    }
+    
+    .section-title {
+      position: relative;
+      padding-bottom: 15px;
+      margin-bottom: 40px;
+      text-align: center;
+    }
+    
+    .section-title:after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 60px;
+      height: 3px;
+      background-color: #ff6600;
+    }
+    
+    .filter-section {
+      background-color: white;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      margin-bottom: 30px;
+    }
+    
+    .specs-highlight {
+      background: linear-gradient(135deg, #ff6600, #ff8c00);
+      color: white;
+      padding: 40px 0;
+      border-radius: 10px;
+      margin-top: 40px;
+    }
+    
+    .spec-item {
+      text-align: center;
+      padding: 15px;
+    }
+    
+    .spec-number {
+      font-size: 32px;
+      font-weight: 700;
+      margin-bottom: 5px;
+    }
+    
+    .spec-label {
+      font-size: 14px;
+      opacity: 0.9;
+    }
+    
+    .rating {
+      color: #ffc107;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header would go here -->
+  <div id="header"></div>
+
+  <!-- Breadcrumb -->
+  <nav aria-label="breadcrumb" class="bg-light">
+    <div class="container">
+      <ol class="breadcrumb py-2 mb-0">
+        <li class="breadcrumb-item"><a href="#"><i class="fas fa-home me-1"></i> Home</a></li>
+        <li class="breadcrumb-item"><a href="#">Products</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Smartphones</li>
+      </ol>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="smartphone-hero">
+    <div class="container">
+      <h1 class="display-4 fw-bold">Premium Smartphones</h1>
+      <p class="lead">Discover the latest smartphones with cutting-edge technology and innovative features</p>
+      <div class="mt-4">
+        <span class="badge bg-light text-dark me-2 p-2">Latest Models</span>
+        <span class="badge bg-light text-dark me-2 p-2">5G Ready</span>
+        <span class="badge bg-light text-dark p-2">Best Prices</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <section class="py-5">
+    <div class="container">
+      <!-- Filter Section -->
+      <div class="filter-section">
+        <div class="row align-items-center">
+          <div class="col-md-3 mb-3 mb-md-0">
+            <h5 class="mb-3">Filter by:</h5>
+          </div>
+          <div class="col-md-3 mb-3 mb-md-0">
+            <select class="form-select">
+              <option selected>All Brands</option>
+              <option>Apple</option>
+              <option>Samsung</option>
+              <option>Google</option>
+              <option>OnePlus</option>
+              <option>Xiaomi</option>
+            </select>
+          </div>
+          <div class="col-md-3 mb-3 mb-md-0">
+            <select class="form-select">
+              <option selected>Price Range</option>
+              <option>Under $300</option>
+              <option>$300 - $600</option>
+              <option>$600 - $900</option>
+              <option>Over $900</option>
+            </select>
+          </div>
+          <div class="col-md-3">
+            <select class="form-select">
+              <option selected>Sort by</option>
+              <option>Newest First</option>
+              <option>Price: Low to High</option>
+              <option>Price: High to Low</option>
+              <option>Best Rating</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="row">
+        <!-- Product 1 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="product-card">
+            <div class="position-relative">
+              <span class="product-badge">New</span>
+              <img src="https://www.apple.com/newsroom/images/2023/09/apple-debuts-iphone-15-and-iphone-15-plus/article/Apple-iPhone-15-lineup-hero-230912_inline.jpg.large.jpg" 
+                   alt="iPhone 15" class="card-img-top product-image">
+            </div>
+            <div class="card-body">
+              <img src="https://www.apple.com/ac/globalnav/7/en_US/images/be15095f-5a20-57d0-ad14-cf4c638e223a/globalnav_apple_image__b5er5ngrzxqq_large.svg" 
+                   alt="Apple" class="brand-logo">
+              <h5 class="card-title">iPhone 15</h5>
+              <p class="card-text text-muted">6.1-inch Super Retina XDR display with Dynamic Island</p>
+              
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+                <small class="text-muted ms-1">4.5 (2.1k)</small>
+              </div>
+              
+              <div class="price-section">
+                <span class="current-price">$829</span>
+                <span class="original-price">$899</span>
+                <span class="discount-badge">Save $70</span>
+              </div>
+              
+              <div class="d-grid gap-2 d-md-flex justify-content-md-start mt-3">
+                <button class="btn btn-buy me-md-2">Buy Now</button>
+                <button class="btn btn-cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="product-card">
+            <div class="position-relative">
+              <span class="product-badge">Best Seller</span>
+              <img src="https://images.samsung.com/is/image/samsung/p6pim/levant/2302/gallery/levant-galaxy-s23-s918-sm-s918bzkgmea-534961799?$650_519_PNG$" 
+                   alt="Samsung S23" class="card-img-top product-image">
+            </div>
+            <div class="card-body">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Samsung_Logo.svg/2560px-Samsung_Logo.svg.png" 
+                   alt="Samsung" class="brand-logo">
+              <h5 class="card-title">Samsung Galaxy S23</h5>
+              <p class="card-text text-muted">6.1" Dynamic AMOLED, Snapdragon 8 Gen 2</p>
+              
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+                <small class="text-muted ms-1">4.0 (1.8k)</small>
+              </div>
+              
+              <div class="price-section">
+                <span class="current-price">$799</span>
+                <span class="original-price">$849</span>
+                <span class="discount-badge">Save $50</span>
+              </div>
+              
+              <div class="d-grid gap-2 d-md-flex justify-content-md-start mt-3">
+                <button class="btn btn-buy me-md-2">Buy Now</button>
+                <button class="btn btn-cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="product-card">
+            <div class="position-relative">
+              <span class="product-badge">New</span>
+              <img src="https://cdn.thewirecutter.com/wp-content/media/2023/10/googlepixel8-2048px-09132-2x1-1.jpg?auto=webp&quality=75&crop=2:1&width=1024" 
+                   alt="Google Pixel 8" class="card-img-top product-image">
+            </div>
+            <div class="card-body">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/2560px-Google_2015_logo.svg.png" 
+                   alt="Google" class="brand-logo" style="height: 20px;">
+              <h5 class="card-title">Google Pixel 8</h5>
+              <p class="card-text text-muted">6.2" Actua display, Google Tensor G3 chip</p>
+              
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+                <small class="text-muted ms-1">4.3 (1.2k)</small>
+              </div>
+              
+              <div class="price-section">
+                <span class="current-price">$699</span>
+                <span class="original-price">$749</span>
+                <span class="discount-badge">Save $50</span>
+              </div>
+              
+              <div class="d-grid gap-2 d-md-flex justify-content-md-start mt-3">
+                <button class="btn btn-buy me-md-2">Buy Now</button>
+                <button class="btn btn-cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="product-card">
+            <div class="position-relative">
+              <span class="product-badge">Trending</span>
+              <img src="https://image01.oneplus.net/ebp/202310/13/1-m00-3c-1c-cpgmb2w6w7saf5xvaamh9h7qy8s313.png" 
+                   alt="OnePlus 11" class="card-img-top product-image">
+            </div>
+            <div class="card-body">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/OnePlus_2021_Logo.svg/1200px-OnePlus_2021_Logo.svg.png" 
+                   alt="OnePlus" class="brand-logo">
+              <h5 class="card-title">OnePlus 11 5G</h5>
+              <p class="card-text text-muted">6.7" Fluid AMOLED, Snapdragon 8 Gen 2</p>
+              
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+                <small class="text-muted ms-1">4.2 (956)</small>
+              </div>
+              
+              <div class="price-section">
+                <span class="current-price">$699</span>
+                <span class="original-price">$799</span>
+                <span class="discount-badge">Save $100</span>
+              </div>
+              
+              <div class="d-grid gap-2 d-md-flex justify-content-md-start mt-3">
+                <button class="btn btn-buy me-md-2">Buy Now</button>
+                <button class="btn btn-cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="product-card">
+            <div class="position-relative">
+              <span class="product-badge">Value Pick</span>
+              <img src="https://i01.appmifile.com/v1/MI_18455B3E4DA706226CF7535A58E875F0267/pms_1675742824.02685928.png" 
+                   alt="Xiaomi 13" class="card-img-top product-image">
+            </div>
+            <div class="card-body">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Xiaomi_logo_%282021-%29.svg/1024px-Xiaomi_logo_%282021-%29.svg.png" 
+                   alt="Xiaomi" class="brand-logo">
+              <h5 class="card-title">Xiaomi 13</h5>
+              <p class="card-text text-muted">6.36" AMOLED, Snapdragon 8 Gen 2</p>
+              
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+                <small class="text-muted ms-1">4.4 (1.1k)</small>
+              </div>
+              
+              <div class="price-section">
+                <span class="current-price">$599</span>
+                <span class="original-price">$699</span>
+                <span class="discount-badge">Save $100</span>
+              </div>
+              
+              <div class="d-grid gap-2 d-md-flex justify-content-md-start mt-3">
+                <button class="btn btn-buy me-md-2">Buy Now</button>
+                <button class="btn btn-cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="product-card">
+            <div class="position-relative">
+              <span class="product-badge">Premium</span>
+              <img src="https://www.apple.com/newsroom/images/2023/09/apple-debuts-iphone-15-and-iphone-15-plus/article/Apple-iPhone-15-Pro-lineup-hero-230912_inline.jpg.large.jpg" 
+                   alt="iPhone 15 Pro" class="card-img-top product-image">
+            </div>
+            <div class="card-body">
+              <img src="https://www.apple.com/ac/globalnav/7/en_US/images/be15095f-5a20-57d0-ad14-cf4c638e223a/globalnav_apple_image__b5er5ngrzxqq_large.svg" 
+                   alt="Apple" class="brand-logo">
+              <h5 class="card-title">iPhone 15 Pro</h5>
+              <p class="card-text text-muted">6.1" Super Retina XDR, A17 Pro chip</p>
+              
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <small class="text-muted ms-1">4.8 (3.2k)</small>
+              </div>
+              
+              <div class="price-section">
+                <span class="current-price">$999</span>
+                <span class="original-price">$1,199</span>
+                <span class="discount-badge">Save $200</span>
+              </div>
+              
+              <div class="d-grid gap-2 d-md-flex justify-content-md-start mt-3">
+                <button class="btn btn-buy me-md-2">Buy Now</button>
+                <button class="btn btn-cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Specifications Highlight -->
+      <div class="specs-highlight">
+        <div class="row text-center">
+          <div class="col-md-3 col-6">
+            <div class="spec-item">
+              <div class="spec-number">48MP</div>
+              <div class="spec-label">Camera Resolution</div>
+            </div>
+          </div>
+          <div class="col-md-3 col-6">
+            <div class="spec-item">
+              <div class="spec-number">5G</div>
+              <div class="spec-label">Connectivity</div>
+            </div>
+          </div>
+          <div class="col-md-3 col-6">
+            <div class="spec-item">
+              <div class="spec-number">120Hz</div>
+              <div class="spec-label">Display Refresh Rate</div>
+            </div>
+          </div>
+          <div class="col-md-3 col-6">
+            <div class="spec-item">
+              <div class="spec-number">5000mAh</div>
+              <div class="spec-label">Battery Capacity</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features-section">
+    <div class="container">
+      <h2 class="section-title">Why Choose Our Smartphones?</h2>
+      
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="feature-box">
+            <div class="feature-icon">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <h4>2-Year Warranty</h4>
+            <p class="text-muted">All our smartphones come with comprehensive 2-year manufacturer warranty for complete peace of mind.</p>
+          </div>
+        </div>
+        
+        <div class="col-md-4 mb-4">
+          <div class="feature-box">
+            <div class="feature-icon">
+              <i class="fas fa-shipping-fast"></i>
+            </div>
+            <h4>Free Shipping</h4>
+            <p class="text-muted">Enjoy free delivery on all smartphone orders with secure packaging and fast shipping across Pakistan.</p>
+          </div>
+        </div>
+        
+        <div class="col-md-4 mb-4">
+          <div class="feature-box">
+            <div class="feature-icon">
+              <i class="fas fa-undo"></i>
+            </div>
+            <h4>Easy Returns</h4>
+            <p class="text-muted">Not satisfied? Return your smartphone within 14 days for a full refund or exchange.</p>
+          </div>
+        </div>
+        
+        <div class="col-md-4 mb-4">
+          <div class="feature-box">
+            <div class="feature-icon">
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+            <h4>Genuine Products</h4>
+            <p class="text-muted">We guarantee 100% genuine products with original accessories and complete documentation.</p>
+          </div>
+        </div>
+        
+        <div class="col-md-4 mb-4">
+          <div class="feature-box">
+            <div class="feature-icon">
+              <i class="fas fa-headset"></i>
+            </div>
+            <h4>Expert Support</h4>
+            <p class="text-muted">Our technical team is available to help you with setup, troubleshooting, and any questions.</p>
+          </div>
+        </div>
+        
+        <div class="col-md-4 mb-4">
+          <div class="feature-box">
+            <div class="feature-icon">
+              <i class="fas fa-percentage"></i>
+            </div>
+            <h4>Best Price Guarantee</h4>
+            <p class="text-muted">Found a better price elsewhere? We'll match it to ensure you get the best deal possible.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+</body>
+</html>

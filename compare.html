@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta name="Description" content="Enter your description here"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+<link rel="stylesheet" href="comapre.css">
+<title>Title</title>
+</head>
+<body>
+
+
+  <div id="header"></div>
+
+  <!-- Hero Section -->
+  <section class="compare-hero">
+    <div class="container">
+      <h1 class="display-4 fw-bold">Compare Products</h1>
+      <p class="lead">Find the perfect electronics by comparing features, specifications, and prices</p>
+    </div>
+  </section>
+
+  <!-- Compare Section -->
+  <section class="compare-section">
+    <div class="container">
+      <h2 class="section-title">Compare Your Favorite Products</h2>
+      <p class="text-center mb-5">Select two products to compare their features side by side</p>
+      
+      <!-- Filter Section -->
+      <div class="filter-section">
+        <div class="row align-items-center">
+          <div class="col-md-4">
+            <label class="form-label fw-bold">Category</label>
+            <select class="form-select" id="categoryFilter">
+              <option value="all">All Categories</option>
+              <option value="smartphone">Smartphones</option>
+              <option value="laptop">Laptops</option>
+              <option value="tv">Televisions</option>
+              <option value="audio">Audio Devices</option>
+              <option value="home">Home Appliances</option>
+            </select>
+          </div>
+          <div class="col-md-4">
+            <label class="form-label fw-bold">Price Range</label>
+            <select class="form-select" id="priceFilter">
+              <option value="all">All Prices</option>
+              <option value="budget">Under $300</option>
+              <option value="mid">$300 - $800</option>
+              <option value="premium">Over $800</option>
+            </select>
+          </div>
+          <div class="col-md-4">
+            <label class="form-label fw-bold">Brand</label>
+            <select class="form-select" id="brandFilter">
+              <option value="all">All Brands</option>
+              <option value="samsung">Samsung</option>
+              <option value="apple">Apple</option>
+              <option value="dell">Dell</option>
+              <option value="sony">Sony</option>
+              <option value="lg">LG</option>
+              <option value="philips">Philips</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Product Selection -->
+      <div class="product-selector">
+        <div class="row g-4">
+          <!-- Product 1 Selection -->
+          <div class="col-md-6">
+            <h4 class="text-center mb-4">Select First Product</h4>
+            <div class="row g-3" id="product1Options">
+              <!-- Product Option 1 -->
+              <div class="col-6">
+                <div class="product-card product-option" data-product="samsung-s23">
+                  <img src="https://images.samsung.com/is/image/samsung/p6pim/levant/2302/gallery/levant-galaxy-s23-s918-sm-s918bzkgmea-534961799?$650_519_PNG$" alt="Samsung S23" class="product-image">
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Samsung_Logo.svg/2560px-Samsung_Logo.svg.png" alt="Samsung" class="brand-logo">
+                  <h6>Samsung Galaxy S23</h6>
+                  <p class="text-muted mb-2">6.1" Display, 128GB</p>
+                  <p class="fw-bold text-primary">$799</p>
+                </div>
+              </div>
+              
+              <!-- Product Option 2 -->
+              <div class="col-6">
+                <div class="product-card product-option" data-product="iphone-15">
+                  <img src="https://www.apple.com/newsroom/images/2023/09/apple-debuts-iphone-15-and-iphone-15-plus/article/Apple-iPhone-15-lineup-hero-230912_inline.jpg.large.jpg" alt="iPhone 15" class="product-image">
+                  <img src="https://www.apple.com/ac/globalnav/7/en_US/images/be15095f-5a20-57d0-ad14-cf4c638e223a/globalnav_apple_image__b5er5ngrzxqq_large.svg" alt="Apple" class="brand-logo">
+                  <h6>iPhone 15</h6>
+                  <p class="text-muted mb-2">6.1" Display, 128GB</p>
+                  <p class="fw-bold text-primary">$829</p>
+                </div>
+              </div>
+              
+              <!-- Product Option 3 -->
+              <div class="col-6">
+                <div class="product-card product-option" data-product="dell-inspiron">
+                  <img src="https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/inspiron-notebooks/15-3520/media-gallery/notebook-inspiron-15-3520-black-gallery-1.psd?fmt=pjpg&pscan=auto&scl=1&wid=3337&hei=2417&qlt=100,0&resMode=sharp2&size=3337,2417" alt="Dell Inspiron" class="product-image">
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Dell_logo_2016.svg/1200px-Dell_logo_2016.svg.png" alt="Dell" class="brand-logo">
+                  <h6>Dell Inspiron 15</h6>
+                  <p class="text-muted mb-2">Intel i5, 8GB RAM</p>
+                  <p class="fw-bold text-primary">$699</p>
+                </div>
+              </div>
+              
+              <!-- Product Option 4 -->
+              <div class="col-6">
+                <div class="product-card product-option" data-product="macbook-air">
+                  <img src="https://www.apple.com/v/macbook-air/s/images/overview/design/color/design_side_midnight__flnancj2vhe6_large.jpg" alt="MacBook Air" class="product-image">
+                  <img src="https://www.apple.com/ac/globalnav/7/en_US/images/be15095f-5a20-57d0-ad14-cf4c638e223a/globalnav_apple_image__b5er5ngrzxqq_large.svg" alt="Apple" class="brand-logo">
+                  <h6>MacBook Air M2</h6>
+                  <p class="text-muted mb-2">13.6" Display, 256GB</p>
+                  <p class="fw-bold text-primary">$1099</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Product 2 Selection -->
+          <div class="col-md-6">
+            <h4 class="text-center mb-4">Select Second Product</h4>
+            <div class="row g-3" id="product2Options">
+              <!-- Product Option 1 -->
+              <div class="col-6">
+                <div class="product-card product-option" data-product="samsung-s23">
+                  <img src="https://images.samsung.com/is/image/samsung/p6pim/levant/2302/gallery/levant-galaxy-s23-s918-sm-s918bzkgmea-534961799?$650_519_PNG$" alt="Samsung S23" class="product-image">
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Samsung_Logo.svg/2560px-Samsung_Logo.svg.png" alt="Samsung" class="brand-logo">
+                  <h6>Samsung Galaxy S23</h6>
+                  <p class="text-muted mb-2">6.1" Display, 128GB</p>
+                  <p class="fw-bold text-primary">$799</p>
+                </div>
+              </div>
+              
+              <!-- Product Option 2 -->
+              <div class="col-6">
+                <div class="product-card product-option" data-product="iphone-15">
+                  <img src="https://www.apple.com/newsroom/images/2023/09/apple-debuts-iphone-15-and-iphone-15-plus/article/Apple-iPhone-15-lineup-hero-230912_inline.jpg.large.jpg" alt="iPhone 15" class="product-image">
+                  <img src="https://www.apple.com/ac/globalnav/7/en_US/images/be15095f-5a20-57d0-ad14-cf4c638e223a/globalnav_apple_image__b5er5ngrzxqq_large.svg" alt="Apple" class="brand-logo">
+                  <h6>iPhone 15</h6>
+                  <p class="text-muted mb-2">6.1" Display, 128GB</p>
+                  <p class="fw-bold text-primary">$829</p>
+                </div>
+              </div>
+              
+              <!-- Product Option 3 -->
+              <div class="col-6">
+                <div class="product-card product-option" data-product="dell-inspiron">
+                  <img src="https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/inspiron-notebooks/15-3520/media-gallery/notebook-inspiron-15-3520-black-gallery-1.psd?fmt=pjpg&pscan=auto&scl=1&wid=3337&hei=2417&qlt=100,0&resMode=sharp2&size=3337,2417" alt="Dell Inspiron" class="product-image">
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Dell_logo_2016.svg/1200px-Dell_logo_2016.svg.png" alt="Dell" class="brand-logo">
+                  <h6>Dell Inspiron 15</h6>
+                  <p class="text-muted mb-2">Intel i5, 8GB RAM</p>
+                  <p class="fw-bold text-primary">$699</p>
+                </div>
+              </div>
+              
+              <!-- Product Option 4 -->
+              <div class="col-6">
+                <div class="product-card product-option" data-product="macbook-air">
+                  <img src="https://www.apple.com/v/macbook-air/s/images/overview/design/color/design_side_midnight__flnancj2vhe6_large.jpg" alt="MacBook Air" class="product-image">
+                  <img src="https://www.apple.com/ac/globalnav/7/en_US/images/be15095f-5a20-57d0-ad14-cf4c638e223a/globalnav_apple_image__b5er5ngrzxqq_large.svg" alt="Apple" class="brand-logo">
+                  <h6>MacBook Air M2</h6>
+                  <p class="text-muted mb-2">13.6" Display, 256GB</p>
+                  <p class="fw-bold text-primary">$1099</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Compare Button -->
+        <div class="row mt-4">
+          <div class="col-12 text-center">
+            <button class="btn btn-compare" id="compareButton">Compare Products</button>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Comparison Results -->
+      <div class="comparison-result" id="comparisonResult">
+        <h3 class="text-center mb-4">Product Comparison</h3>
+        
+        <div class="table-responsive">
+          <table class="table table-bordered comparison-table">
+            <thead>
+              <tr>
+                <th width="25%">Features</th>
+                <th width="37.5%" id="product1Header">Product 1</th>
+                <th width="37.5%" id="product2Header">Product 2</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Display Size</strong></td>
+                <td id="p1-display">-</td>
+                <td id="p2-display">-</td>
+              </tr>
+              <tr>
+                <td><strong>Processor</strong></td>
+                <td id="p1-processor">-</td>
+                <td id="p2-processor">-</td>
+              </tr>
+              <tr>
+                <td><strong>RAM</strong></td>
+                <td id="p1-ram">-</td>
+                <td id="p2-ram">-</td>
+              </tr>
+              <tr>
+                <td><strong>Storage</strong></td>
+                <td id="p1-storage">-</td>
+                <td id="p2-storage">-</td>
+              </tr>
+              <tr>
+                <td><strong>Battery Life</strong></td>
+                <td id="p1-battery">-</td>
+                <td id="p2-battery">-</td>
+              </tr>
+              <tr>
+                <td><strong>Camera</strong></td>
+                <td id="p1-camera">-</td>
+                <td id="p2-camera">-</td>
+              </tr>
+              <tr>
+                <td><strong>Operating System</strong></td>
+                <td id="p1-os">-</td>
+                <td id="p2-os">-</td>
+              </tr>
+              <tr>
+                <td><strong>Weight</strong></td>
+                <td id="p1-weight">-</td>
+                <td id="p2-weight">-</td>
+              </tr>
+              <tr>
+                <td><strong>Price</strong></td>
+                <td id="p1-price">-</td>
+                <td id="p2-price">-</td>
+              </tr>
+              <tr>
+                <td><strong>Warranty</strong></td>
+                <td id="p1-warranty">-</td>
+                <td id="p2-warranty">-</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        
+        <div class="row mt-4">
+          <div class="col-md-6 text-center">
+            <button class="btn btn-outline-primary">Add to Cart</button>
+          </div>
+          <div class="col-md-6 text-center">
+            <button class="btn btn-outline-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Footer  -->
+  <section class="footer bg-light py-5">
+    <div class="container">
+      <div class="row text-center text-md-start g-4">
+        <div class="col-md-4">
+          <h5 class="text-orange fw-bold">Liberty Electronics</h5>
+          <p>Your one-stop online store for premium electronics. Quality products, reliable service, and modern solutions for your home and lifestyle.</p>
+        </div>
+        <div class="col-md-4">
+          <h5 class="text-orange fw-bold">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-dark text-decoration-none">Home</a></li>
+            <li><a href="#" class="text-dark text-decoration-none">Shop</a></li>
+            <li><a href="#" class="text-dark text-decoration-none">About Us</a></li>
+            <li><a href="#" class="text-dark text-decoration-none">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h5 class="text-orange fw-bold">Contact Info</h5>
+          <p class="mb-1">Email: support@libertyelectronics.com</p>
+          <p class="mb-1">Phone: +92 300 1234567</p>
+          <p class="mb-0">Address: 123 Main Street, Karachi, Pakistan</p>
+        </div>
+      </div>
+      <div class="row mt-4">
+        <div class="col text-center text-secondary">
+          &copy; 2025 Liberty Electronics. All Rights Reserved.
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+  
+  <script>
+    // Product data
+    const products = {
+      'samsung-s23': {
+        name: 'Samsung Galaxy S23',
+        brand: 'Samsung',
+        display: '6.1" Dynamic AMOLED',
+        processor: 'Snapdragon 8 Gen 2',
+        ram: '8GB',
+        storage: '128GB',
+        battery: '3900 mAh',
+        camera: '50MP + 10MP + 12MP',
+        os: 'Android 13',
+        weight: '168g',
+        price: '$799',
+        warranty: '2 Years'
+      },
+      'iphone-15': {
+        name: 'iPhone 15',
+        brand: 'Apple',
+        display: '6.1" Super Retina XDR',
+        processor: 'A16 Bionic',
+        ram: '6GB',
+        storage: '128GB',
+        battery: '3349 mAh',
+        camera: '48MP + 12MP',
+        os: 'iOS 17',
+        weight: '171g',
+        price: '$829',
+        warranty: '1 Year'
+      },
+      'dell-inspiron': {
+        name: 'Dell Inspiron 15',
+        brand: 'Dell',
+        display: '15.6" FHD',
+        processor: 'Intel Core i5-1235U',
+        ram: '8GB DDR4',
+        storage: '512GB SSD',
+        battery: '4-6 hours',
+        camera: '720p HD',
+        os: 'Windows 11',
+        weight: '1.8kg',
+        price: '$699',
+        warranty: '1 Year'
+      },
+      'macbook-air': {
+        name: 'MacBook Air M2',
+        brand: 'Apple',
+        display: '13.6" Liquid Retina',
+        processor: 'Apple M2',
+        ram: '8GB',
+        storage: '256GB SSD',
+        battery: '18 hours',
+        camera: '1080p FaceTime HD',
+        os: 'macOS',
+        weight: '1.24kg',
+        price: '$1099',
+        warranty: '1 Year'
+      }
+    };
+    
+    let selectedProduct1 = null;
+    let selectedProduct2 = null;
+    
+    // Product selection
+    document.querySelectorAll('#product1Options .product-option').forEach(option => {
+      option.addEventListener('click', function() {
+        document.querySelectorAll('#product1Options .product-option').forEach(opt => {
+          opt.classList.remove('selected');
+        });
+        this.classList.add('selected');
+        selectedProduct1 = this.getAttribute('data-product');
+      });
+    });
+    
+    document.querySelectorAll('#product2Options .product-option').forEach(option => {
+      option.addEventListener('click', function() {
+        document.querySelectorAll('#product2Options .product-option').forEach(opt => {
+          opt.classList.remove('selected');
+        });
+        this.classList.add('selected');
+        selectedProduct2 = this.getAttribute('data-product');
+      });
+    });
+    
+    // Compare button
+    document.getElementById('compareButton').addEventListener('click', function() {
+      if (!selectedProduct1 || !selectedProduct2) {
+        alert('Please select two products to compare');
+        return;
+      }
+      
+      if (selectedProduct1 === selectedProduct2) {
+        alert('Please select two different products to compare');
+        return;
+      }
+      
+      // Update comparison table
+      const product1 = products[selectedProduct1];
+      const product2 = products[selectedProduct2];
+      
+      document.getElementById('product1Header').textContent = product1.name;
+      document.getElementById('product2Header').textContent = product2.name;
+      
+      document.getElementById('p1-display').textContent = product1.display;
+      document.getElementById('p2-display').textContent = product2.display;
+      
+      document.getElementById('p1-processor').textContent = product1.processor;
+      document.getElementById('p2-processor').textContent = product2.processor;
+      
+      document.getElementById('p1-ram').textContent = product1.ram;
+      document.getElementById('p2-ram').textContent = product2.ram;
+      
+      document.getElementById('p1-storage').textContent = product1.storage;
+      document.getElementById('p2-storage').textContent = product2.storage;
+      
+      document.getElementById('p1-battery').textContent = product1.battery;
+      document.getElementById('p2-battery').textContent = product2.battery;
+      
+      document.getElementById('p1-camera').textContent = product1.camera;
+      document.getElementById('p2-camera').textContent = product2.camera;
+      
+      document.getElementById('p1-os').textContent = product1.os;
+      document.getElementById('p2-os').textContent = product2.os;
+      
+      document.getElementById('p1-weight').textContent = product1.weight;
+      document.getElementById('p2-weight').textContent = product2.weight;
+      
+      document.getElementById('p1-price').textContent = product1.price;
+      document.getElementById('p2-price').textContent = product2.price;
+      
+      document.getElementById('p1-warranty').textContent = product1.warranty;
+      document.getElementById('p2-warranty').textContent = product2.warranty;
+      
+      // Show comparison result
+      document.getElementById('comparisonResult').style.display = 'block';
+      
+      // Scroll to results
+      document.getElementById('comparisonResult').scrollIntoView({ behavior: 'smooth' });
+    });
+    
+    // Filter functionality
+    document.getElementById('categoryFilter').addEventListener('change', filterProducts);
+    document.getElementById('priceFilter').addEventListener('change', filterProducts);
+    document.getElementById('brandFilter').addEventListener('change', filterProducts);
+    
+    function filterProducts() {
+      // This is a simplified filter - in a real implementation, you would have more complex filtering logic
+      const category = document.getElementById('categoryFilter').value;
+      const price = document.getElementById('priceFilter').value;
+      const brand = document.getElementById('brandFilter').value;
+      
+      // Reset selections when filters change
+      selectedProduct1 = null;
+      selectedProduct2 = null;
+      document.querySelectorAll('.product-option').forEach(opt => {
+        opt.classList.remove('selected');
+      });
+      
+      // Show/hide products based on filters
+      // This is a basic implementation - you would expand this based on your product data
+      document.querySelectorAll('.product-option').forEach(option => {
+        let show = true;
+        
+        // Category filter
+        if (category !== 'all') {
+          const productId = option.getAttribute('data-product');
+          if (category === 'smartphone' && !productId.includes('s23') && !productId.includes('iphone')) {
+            show = false;
+          } else if (category === 'laptop' && !productId.includes('inspiron') && !productId.includes('macbook')) {
+            show = false;
+          }
+        }
+        
+        // Brand filter
+        if (brand !== 'all') {
+          const productId = option.getAttribute('data-product');
+          if (brand === 'samsung' && !productId.includes('samsung')) {
+            show = false;
+          } else if (brand === 'apple' && !productId.includes('iphone') && !productId.includes('macbook')) {
+            show = false;
+          } else if (brand === 'dell' && !productId.includes('dell')) {
+            show = false;
+          }
+        }
+        
+        // Price filter
+        if (price !== 'all') {
+          const priceText = option.querySelector('.fw-bold').textContent;
+          const priceValue = parseInt(priceText.replace('$', ''));
+          
+          if (price === 'budget' && priceValue > 300) {
+            show = false;
+          } else if (price === 'mid' && (priceValue <= 300 || priceValue > 800)) {
+            show = false;
+          } else if (price === 'premium' && priceValue <= 800) {
+            show = false;
+          }
+        }
+        
+        if (show) {
+          option.parentElement.style.display = 'block';
+        } else {
+          option.parentElement.style.display = 'none';
+        }
+      });
+    }
+  </script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+<script src="/header.js"></script>
+</body>
+</html>

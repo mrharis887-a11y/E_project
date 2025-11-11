@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta name="Description" content="Enter your description here"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+<link rel="stylesheet" href="/contact.css">
+<title>Title</title>
+</head>
+<body>
+<body>
+
+
+  <div id="header"></div>
+
+  <!-- Hero Section -->
+  <section class="contact-hero">
+    <div class="container">
+      <h1 class="display-4 fw-bold">Contact Us</h1>
+      <p class="lead">We're here to help! Get in touch with our team for any questions or support.</p>
+    </div>
+  </section>
+
+  <!-- Contact Form & Info -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-5">
+        <!-- Contact Form -->
+        <div class="col-lg-8">
+          <div class="contact-card">
+            <h2 class="section-title">Send Us a Message</h2>
+            <p class="mb-4">Fill out the form below and we'll get back to you as soon as possible.</p>
+            
+            <form class="needs-validation" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="firstName" class="form-label">First Name *</label>
+                  <input type="text" class="form-control" id="firstName" pattern="[A-Za-z]{1,6}" required>
+                  <div class="invalid-feedback">
+                    Please provide a valid first name (letters only, max 6 characters).
+                  </div>
+                  <div class="valid-feedback">
+                    Looks good!
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <label for="lastName" class="form-label">Last Name *</label>
+                  <input type="text" class="form-control" id="lastName" pattern="[A-Za-z]{1,6}" required>
+                  <div class="invalid-feedback">
+                    Please provide a valid last name (letters only, max 6 characters).
+                  </div>
+                  <div class="valid-feedback">
+                    Looks good!
+                  </div>
+                </div>
+                <div class="col-12">
+                  <label for="email" class="form-label">Email Address *</label>
+                  <input type="email" class="form-control" id="email" required>
+                  <div class="invalid-feedback">
+                    Please provide a valid email address.
+                  </div>
+                  <div class="valid-feedback">
+                    Looks good!
+                  </div>
+                </div>
+                <div class="col-12">
+                  <label for="phone" class="form-label">Phone Number</label>
+                  <input type="tel" class="form-control" id="phone" pattern="[0-9+]{7,15}">
+                  <div class="invalid-feedback">
+                    Please provide a valid phone number (numbers only, 7-15 digits).
+                  </div>
+                  <div class="valid-feedback">
+                    Looks good!
+                  </div>
+                </div>
+                <div class="col-12">
+                  <label for="subject" class="form-label">Subject *</label>
+                  <select class="form-select" id="subject" required>
+                    <option value="" selected disabled>Select a subject</option>
+                    <option value="general">General Inquiry</option>
+                    <option value="product">Product Information</option>
+                    <option value="order">Order Status</option>
+                    <option value="return">Return & Exchange</option>
+                    <option value="warranty">Warranty Claim</option>
+                    <option value="technical">Technical Support</option>
+                    <option value="other">Other</option>
+                  </select>
+                  <div class="invalid-feedback">
+                    Please select a subject.
+                  </div>
+                </div>
+                <div class="col-12">
+                  <label for="message" class="form-label">Message *</label>
+                  <textarea class="form-control" id="message" rows="5" required></textarea>
+                  <div class="invalid-feedback">
+                    Please provide your message.
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="newsletter">
+                    <label class="form-check-label" for="newsletter">
+                      Subscribe to our newsletter for updates and special offers
+                    </label>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <button class="btn btn-contact" type="submit">Send Message</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+        
+        <!-- Contact Information -->
+        <div class="col-lg-4">
+          <div class="contact-card">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="mb-4">We'd love to hear from you. Here's how you can reach us.</p>
+            
+            <div class="info-box">
+              <h5><i class="fas fa-map-marker-alt text-orange me-2"></i> Our Address</h5>
+              <p class="mb-0">123 Main Street, Karachi, Pakistan</p>
+            </div>
+            
+            <div class="info-box">
+              <h5><i class="fas fa-phone text-orange me-2"></i> Call Us</h5>
+              <p class="mb-0">+92 300 1234567</p>
+              <p class="mb-0">+92 21 1234567</p>
+            </div>
+            
+            <div class="info-box">
+              <h5><i class="fas fa-envelope text-orange me-2"></i> Email Us</h5>
+              <p class="mb-0">support@libertyelectronics.com</p>
+              <p class="mb-0">sales@libertyelectronics.com</p>
+            </div>
+            
+            <div class="info-box">
+              <h5><i class="fas fa-clock text-orange me-2"></i> Business Hours</h5>
+              <p class="mb-1">Monday - Saturday: 9:00 AM - 6:00 PM</p>
+              <p class="mb-0">Sunday: 10:00 AM - 4:00 PM</p>
+            </div>
+            
+            <div class="mt-4">
+              <h5 class="mb-3">Follow Us</h5>
+              <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Methods -->
+  <section class="contact-methods">
+    <div class="container">
+      <h2 class="section-title text-center">Other Ways to Connect</h2>
+      <p class="text-center mb-5">Choose the method that works best for you</p>
+      
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="method-item">
+            <i class="fas fa-comments contact-icon"></i>
+            <h4>Live Chat</h4>
+            <p>Chat with our support team in real-time during business hours for immediate assistance.</p>
+            <button class="btn btn-outline-primary">Start Chat</button>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="method-item">
+            <i class="fas fa-phone-volume contact-icon"></i>
+            <h4>Phone Support</h4>
+            <p>Call us directly for personalized assistance with your queries and concerns.</p>
+            <button class="btn btn-outline-primary">Call Now</button>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="method-item">
+            <i class="fas fa-store contact-icon"></i>
+            <h4>Visit Our Store</h4>
+            <p>Come see us in person at our main store location for hands-on product experience.</p>
+            <button class="btn btn-outline-primary">Get Directions</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="section-title text-center">Frequently Asked Questions</h2>
+      <p class="text-center mb-5">Quick answers to common questions</p>
+      
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="faq-item">
+            <h5>How long does it take to get a response?</h5>
+            <p class="mb-0">We typically respond to all inquiries within 24 hours during business days. For urgent matters, we recommend using our phone support or live chat.</p>
+          </div>
+          
+          <div class="faq-item">
+            <h5>Do you offer technical support for products?</h5>
+            <p class="mb-0">Yes, we provide technical support for all products purchased from Liberty Electronics. Our technical team is available during business hours to assist you.</p>
+          </div>
+          
+          <div class="faq-item">
+            <h5>Can I return a product purchased online at your physical store?</h5>
+            <p class="mb-0">Yes, you can return online purchases at any of our physical store locations. Please bring your order confirmation and the product in its original packaging.</p>
+          </div>
+          
+          <div class="faq-item">
+            <h5>Do you ship internationally?</h5>
+            <p class="mb-0">Currently, we only ship within Pakistan. We're working on expanding our shipping options to international locations in the near future.</p>
+          </div>
+          
+          <div class="faq-item">
+            <h5>How can I track my order?</h5>
+            <p class="mb-0">Once your order ships, you'll receive a tracking number via email. You can use this number on our website or the courier service's website to track your package.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title text-center">Find Our Store</h2>
+      <p class="text-center mb-5">Visit us at our main location in Karachi</p>
+      
+      <div class="row">
+        <div class="col-12">
+          <div class="map-container">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14478.083736767382!2d67.02854727426278!3d24.87719691933297!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33e70e4d5e039%3A0x92c335e6e2313f8e!2sKarachi%2C%20Pakistan!5e0!3m2!1sen!2s!4v1698765432107!5m2!1sen!2s" 
+              width="100%" 
+              height="400" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Footer -->
+  <section class="footer bg-light py-5">
+    <div class="container">
+      <div class="row text-center text-md-start g-4">
+        <div class="col-md-4">
+          <h5 class="text-orange fw-bold">Liberty Electronics</h5>
+          <p>Your one-stop online store for premium electronics. Quality products, reliable service, and modern solutions for your home and lifestyle.</p>
+        </div>
+        <div class="col-md-4">
+          <h5 class="text-orange fw-bold">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-dark text-decoration-none">Home</a></li>
+            <li><a href="#" class="text-dark text-decoration-none">Shop</a></li>
+            <li><a href="#" class="text-dark text-decoration-none">About Us</a></li>
+            <li><a href="#" class="text-dark text-decoration-none">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h5 class="text-orange fw-bold">Contact Info</h5>
+          <p class="mb-1">Email: support@libertyelectronics.com</p>
+          <p class="mb-1">Phone: +92 300 1234567</p>
+          <p class="mb-0">Address: 123 Main Street, Karachi, Pakistan</p>
+        </div>
+      </div>
+      <div class="row mt-4">
+        <div class="col text-center text-secondary">
+          &copy; 2025 Liberty Electronics. All Rights Reserved.
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+  
+  <script>
+    // Form validation
+    (function() {
+      'use strict';
+      
+      // Fetch all the forms we want to apply custom Bootstrap validation styles to
+      var forms = document.querySelectorAll('.needs-validation');
+      
+      // Loop over them and prevent submission
+      Array.prototype.slice.call(forms).forEach(function(form) {
+        form.addEventListener('submit', function(event) {
+          if (!form.checkValidity()) {
+            event.preventDefault();
+            event.stopPropagation();
+          }
+          
+          form.classList.add('was-validated');
+        }, false);
+      });
+    })();
+    
+    // Email validation
+    document.getElementById('email').addEventListener('input', function() {
+      const email = this.value;
+      const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      
+      if (email && !emailPattern.test(email)) {
+        this.setCustomValidity('Please enter a valid email address.');
+      } else {
+        this.setCustomValidity('');
+      }
+    });
+    
+    // Name validation - only letters, max 6 characters
+    document.getElementById('firstName').addEventListener('input', function() {
+      const name = this.value;
+      const namePattern = /^[A-Za-z]{1,6}$/;
+      
+      if (name && !namePattern.test(name)) {
+        this.setCustomValidity('Please use only letters (A-Z) and maximum 6 characters.');
+      } else {
+        this.setCustomValidity('');
+      }
+    });
+    
+    document.getElementById('lastName').addEventListener('input', function() {
+      const name = this.value;
+      const namePattern = /^[A-Za-z]{1,6}$/;
+      
+      if (name && !namePattern.test(name)) {
+        this.setCustomValidity('Please use only letters (A-Z) and maximum 6 characters.');
+      } else {
+        this.setCustomValidity('');
+      }
+    });
+    
+    // Phone validation - only numbers and +, 7-15 digits
+    document.getElementById('phone').addEventListener('input', function() {
+      const phone = this.value;
+      const phonePattern = /^[0-9+]{7,15}$/;
+      
+      if (phone && !phonePattern.test(phone)) {
+        this.setCustomValidity('Please use only numbers and + symbol, 7-15 characters.');
+      } else {
+        this.setCustomValidity('');
+      }
+    });
+  </script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+<script src="/header.js"></script>
+</body>
+</html>
